@@ -1,0 +1,1 @@
+All analytic data has been collected via native Segment SDK. We collect game data by 2 functions: Identity and Track
