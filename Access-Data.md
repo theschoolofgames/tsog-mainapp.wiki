@@ -1,0 +1,1 @@
+We can view and edit rawEvents data in this link http://tsog.hub102.com/dashboard#/manage/db/countly/rawEvents
