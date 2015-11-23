@@ -1,1 +1,1 @@
-We can view and edit rawEvents data in this link http://tsog.hub102.com/dashboard#/manage/db/countly/rawEvents
+We can view and edit rawEvents data in this link http://130.211.178.51:8080/dashboard#/manage/db/countly/rawEvents_app_9d15b53c946fe34293adf8efbf38dd843da86aea
