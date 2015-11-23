@@ -2,7 +2,7 @@
 
 Create a segment app and countly app.
 
-Create a game in our backend http://104.197.109.251/keystone/games
+Create a game in our backend http://130.211.178.51/keystone/games
 
 ###Analytics
 1. Integrate segmentio SDK with countly sdk bundled in: https://segment.com/docs/libraries/ 
